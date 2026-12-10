@@ -1,0 +1,41 @@
+{
+  "description": "Проверка функций сложения, умножения, определения чётности числа и приветствия.",
+  "tests": [
+    {
+      "name": "Проверка сложения",
+      "function": "add",
+      "args": [ 2, 3 ],
+      "expected": 5
+    },
+    {
+      "name": "Проверка умножения",
+      "function": "multiply",
+      "args": [ 4, 5 ],
+      "expected": 20
+    },
+    {
+      "name": "Проверка чётного числа",
+      "function": "is_even",
+      "args": [ 8 ],
+      "expected": true
+    },
+    {
+      "name": "Проверка нечётного числа",
+      "function": "is_even",
+      "args": [ 7 ],
+      "expected": false
+    },
+    {
+      "name": "Проверка приветствия",
+      "function": "greet",
+      "args": [ "Карина" ],
+      "expected": "Привет, Карина"
+    },
+    {
+      "name": "Проверка сложения с отрицательным числом",
+      "function": "add",
+      "args": [ -5, 3 ],
+      "expected": -2
+    }
+  ]
+}
